@@ -40,5 +40,5 @@ document.querySelector("#palo-abajo").style.color = "red";
 
 let carta = generarCarta();// llama a la función que genera una carta al azar
  // muestra la carta en el DOM usando el numero y el palo
-mostrarCarta(carta[0], carta[1]); // carta[0] es el numero y carta[1] es el palo
+mostrarCarta(carta[0], carta[1]); 
 
